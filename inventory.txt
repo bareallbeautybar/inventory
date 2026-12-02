@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/1/2026, 12:45:50 PM
+Last Updated: 12/1/2026, 8:45:49 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -61,9 +61,9 @@ Brand: Skin For Life
 Barcode: 819069013285
 Size: 6 oz
 Price: 36
-Geneva Stock: 0
+Geneva Stock: 1
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 3
 
 ----------------------------------------
 
@@ -490,9 +490,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008052
 Size: 
 Price: 22.5
-Geneva Stock: 8
+Geneva Stock: 13
 Glen Ellyn Stock: 1
-Total Stock: 9
+Total Stock: 14
 
 ----------------------------------------
 
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 236
+Geneva Stock: 235
 Glen Ellyn Stock: 4
-Total Stock: 240
+Total Stock: 239
 
 ----------------------------------------
 
@@ -919,9 +919,9 @@ Brand: Skin For Life
 Barcode: 819069013261
 Size: 6 oz
 Price: 32
-Geneva Stock: 0
+Geneva Stock: 8
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 10
 
 ----------------------------------------
 
@@ -930,9 +930,9 @@ Brand: Skin For Life
 Barcode: 819069013254
 Size: 6 oz
 Price: 32
-Geneva Stock: 0
+Geneva Stock: 7
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 9
 
 ----------------------------------------
 
@@ -1326,9 +1326,9 @@ Brand: Skin For Life
 Barcode: 819069013186
 Size: 1.6 oz
 Price: 72
-Geneva Stock: 9
+Geneva Stock: 8
 Glen Ellyn Stock: 1
-Total Stock: 10
+Total Stock: 9
 
 ----------------------------------------
 
@@ -1513,9 +1513,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008823
 Size: 
 Price: 30
-Geneva Stock: 2
+Geneva Stock: 5
 Glen Ellyn Stock: 1
-Total Stock: 3
+Total Stock: 6
 
 ----------------------------------------
 
@@ -1678,9 +1678,9 @@ Brand: Skin For Life
 Barcode: 819069013162
 Size: 1 oz
 Price: 62
-Geneva Stock: 0
+Geneva Stock: 5
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 7
 
 ----------------------------------------
 
@@ -1700,9 +1700,9 @@ Brand: Skin For Life
 Barcode: 820240139106
 Size: 1 oz
 Price: 36
-Geneva Stock: 2
+Geneva Stock: 1
 Glen Ellyn Stock: 2
-Total Stock: 4
+Total Stock: 3
 
 ----------------------------------------
 
