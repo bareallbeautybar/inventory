@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/4/2026, 12:45:48 PM
+Last Updated: 12/4/2026, 4:45:49 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -138,9 +138,9 @@ Brand: Berodin/Tuel
 Barcode: 844206000811
 Size: 8 oz
 Price: 38
-Geneva Stock: 17
+Geneva Stock: 16
 Glen Ellyn Stock: 8
-Total Stock: 25
+Total Stock: 24
 
 ----------------------------------------
 
@@ -182,9 +182,9 @@ Brand: Berodin/Tuel
 Barcode: 844206001337
 Size: 1.7 oz
 Price: 46
-Geneva Stock: 3
+Geneva Stock: 2
 Glen Ellyn Stock: 2
-Total Stock: 5
+Total Stock: 4
 
 ----------------------------------------
 
@@ -479,9 +479,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008038
 Size: 
 Price: 22.5
-Geneva Stock: 14
+Geneva Stock: 13
 Glen Ellyn Stock: 7
-Total Stock: 21
+Total Stock: 20
 
 ----------------------------------------
 
@@ -491,8 +491,8 @@ Barcode: 851397008052
 Size: 
 Price: 22.5
 Geneva Stock: 13
-Glen Ellyn Stock: 1
-Total Stock: 14
+Glen Ellyn Stock: 6
+Total Stock: 19
 
 ----------------------------------------
 
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 235
+Geneva Stock: 234
 Glen Ellyn Stock: 4
-Total Stock: 239
+Total Stock: 238
 
 ----------------------------------------
 
@@ -809,9 +809,9 @@ Brand: BiON
 Barcode: 658580350017
 Size: 4 oz
 Price: 22
-Geneva Stock: 0
+Geneva Stock: 4
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 6
 
 ----------------------------------------
 
@@ -820,9 +820,9 @@ Brand: BiON
 Barcode: 658580349967
 Size: 4 oz
 Price: 26
-Geneva Stock: 1
+Geneva Stock: 5
 Glen Ellyn Stock: 2
-Total Stock: 3
+Total Stock: 7
 
 ----------------------------------------
 
@@ -919,9 +919,9 @@ Brand: Skin For Life
 Barcode: 819069013261
 Size: 6 oz
 Price: 32
-Geneva Stock: 8
-Glen Ellyn Stock: 2
-Total Stock: 10
+Geneva Stock: 7
+Glen Ellyn Stock: 4
+Total Stock: 11
 
 ----------------------------------------
 
@@ -931,8 +931,8 @@ Barcode: 819069013254
 Size: 6 oz
 Price: 32
 Geneva Stock: 7
-Glen Ellyn Stock: 2
-Total Stock: 9
+Glen Ellyn Stock: 4
+Total Stock: 11
 
 ----------------------------------------
 
@@ -1327,8 +1327,8 @@ Barcode: 819069013186
 Size: 1.6 oz
 Price: 72
 Geneva Stock: 8
-Glen Ellyn Stock: 1
-Total Stock: 9
+Glen Ellyn Stock: 7
+Total Stock: 15
 
 ----------------------------------------
 
@@ -1403,9 +1403,9 @@ Brand: BiON
 Barcode: 658580350239
 Size: 1.7 oz
 Price: 40
-Geneva Stock: 2
+Geneva Stock: 18
 Glen Ellyn Stock: 8
-Total Stock: 10
+Total Stock: 26
 
 ----------------------------------------
 
@@ -1414,9 +1414,9 @@ Brand: BiON
 Barcode: 658580350246
 Size: 1.7 oz
 Price: 40
-Geneva Stock: 4
+Geneva Stock: 24
 Glen Ellyn Stock: 10
-Total Stock: 14
+Total Stock: 34
 
 ----------------------------------------
 
@@ -1447,9 +1447,9 @@ Brand: BiON
 Barcode: 669185519440
 Size: 1.7 oz
 Price: 30
-Geneva Stock: 0
+Geneva Stock: 4
 Glen Ellyn Stock: 3
-Total Stock: 3
+Total Stock: 7
 
 ----------------------------------------
 
@@ -1480,9 +1480,9 @@ Brand: BiON
 Barcode: Bion-Travel-light1
 Size: 0.5 oz
 Price: 14
-Geneva Stock: 8
+Geneva Stock: 17
 Glen Ellyn Stock: 10
-Total Stock: 18
+Total Stock: 27
 
 ----------------------------------------
 
@@ -1514,8 +1514,8 @@ Barcode: 851397008823
 Size: 
 Price: 30
 Geneva Stock: 5
-Glen Ellyn Stock: 1
-Total Stock: 6
+Glen Ellyn Stock: 3
+Total Stock: 8
 
 ----------------------------------------
 
@@ -1568,9 +1568,9 @@ Brand: BiON
 Barcode: 837654648131
 Size: 1 oz
 Price: 38
-Geneva Stock: 0
+Geneva Stock: 12
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 14
 
 ----------------------------------------
 
@@ -1777,9 +1777,9 @@ Brand: BiON
 Barcode: 658580350123
 Size: 
 Price: 28
-Geneva Stock: 4
+Geneva Stock: 8
 Glen Ellyn Stock: 3
-Total Stock: 7
+Total Stock: 11
 
 ----------------------------------------
 
