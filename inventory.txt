@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/7/2026, 12:45:52 PM
+Last Updated: 12/7/2026, 8:45:50 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 233
+Geneva Stock: 232
 Glen Ellyn Stock: 4
-Total Stock: 237
+Total Stock: 236
 
 ----------------------------------------
 
@@ -875,9 +875,9 @@ Brand: Glymed
 Barcode: US-GM-057R
 Size: 6.75 oz
 Price: 41
-Geneva Stock: 0
+Geneva Stock: 20
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 22
 
 ----------------------------------------
 
@@ -897,9 +897,9 @@ Brand: Glymed
 Barcode: US-GM-126R
 Size: 8 oz
 Price: 44
-Geneva Stock: 1
+Geneva Stock: 6
 Glen Ellyn Stock: 3
-Total Stock: 4
+Total Stock: 9
 
 ----------------------------------------
 
@@ -919,9 +919,9 @@ Brand: Skin For Life
 Barcode: 819069013261
 Size: 6 oz
 Price: 32
-Geneva Stock: 7
+Geneva Stock: 6
 Glen Ellyn Stock: 4
-Total Stock: 11
+Total Stock: 10
 
 ----------------------------------------
 
@@ -1205,9 +1205,9 @@ Brand: Glymed
 Barcode: US-GM-41ER
 Size: 1 oz
 Price: 100
-Geneva Stock: 3
+Geneva Stock: 6
 Glen Ellyn Stock: 5
-Total Stock: 8
+Total Stock: 11
 
 ----------------------------------------
 
@@ -1216,9 +1216,9 @@ Brand: Glymed
 Barcode: US-GM-031R
 Size: 1 oz
 Price: 74
-Geneva Stock: 0
+Geneva Stock: 7
 Glen Ellyn Stock: 1
-Total Stock: 1
+Total Stock: 8
 
 ----------------------------------------
 
@@ -1227,9 +1227,9 @@ Brand: Glymed
 Barcode: US-GM-088R
 Size: 2 oz
 Price: 31
-Geneva Stock: 0
+Geneva Stock: 8
 Glen Ellyn Stock: 4
-Total Stock: 4
+Total Stock: 12
 
 ----------------------------------------
 
@@ -1238,9 +1238,9 @@ Brand: Glymed
 Barcode: US-GM-058R
 Size: 1.69 oz
 Price: 88
-Geneva Stock: 0
+Geneva Stock: 16
 Glen Ellyn Stock: 5
-Total Stock: 5
+Total Stock: 21
 
 ----------------------------------------
 
@@ -1249,9 +1249,9 @@ Brand: Glymed
 Barcode: US-GM-029R
 Size: 1.6 oz
 Price: 66
-Geneva Stock: 2
+Geneva Stock: 6
 Glen Ellyn Stock: 0
-Total Stock: 2
+Total Stock: 6
 
 ----------------------------------------
 
@@ -1623,9 +1623,9 @@ Brand: Glymed
 Barcode: US-GM-026R
 Size: 2 oz
 Price: 48
-Geneva Stock: 2
+Geneva Stock: 12
 Glen Ellyn Stock: 2
-Total Stock: 4
+Total Stock: 14
 
 ----------------------------------------
 
@@ -1656,9 +1656,9 @@ Brand: Glymed
 Barcode: US-GM-091R
 Size: 1 oz
 Price: 114
-Geneva Stock: 2
+Geneva Stock: 4
 Glen Ellyn Stock: 1
-Total Stock: 3
+Total Stock: 5
 
 ----------------------------------------
 
@@ -1821,9 +1821,9 @@ Brand: Glymed
 Barcode: US-GM-28ER
 Size: 2 oz
 Price: 68
-Geneva Stock: 0
+Geneva Stock: 7
 Glen Ellyn Stock: 0
-Total Stock: 0
+Total Stock: 7
 
 ----------------------------------------
 
