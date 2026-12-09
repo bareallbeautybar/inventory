@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/9/2026, 12:45:49 PM
+Last Updated: 12/9/2026, 4:45:49 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -127,9 +127,9 @@ Brand: Berodin/Tuel
 Barcode: 844206000361
 Size: 1.7 oz
 Price: 40
-Geneva Stock: 14
+Geneva Stock: 13
 Glen Ellyn Stock: 15
-Total Stock: 29
+Total Stock: 28
 
 ----------------------------------------
 
@@ -314,9 +314,9 @@ Brand: Lemon & Lavender
 Barcode: 722950337394
 Size: 
 Price: 4
-Geneva Stock: 1
+Geneva Stock: 0
 Glen Ellyn Stock: 0
-Total Stock: 1
+Total Stock: 0
 
 ----------------------------------------
 
