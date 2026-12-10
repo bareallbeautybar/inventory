@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/10/2026, 12:45:48 PM
+Last Updated: 12/10/2026, 4:45:49 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -1337,9 +1337,9 @@ Brand: Skin For Life
 Barcode: 819069010093
 Size: 1.6 oz
 Price: 66
-Geneva Stock: 27
+Geneva Stock: 26
 Glen Ellyn Stock: 8
-Total Stock: 35
+Total Stock: 34
 
 ----------------------------------------
 
