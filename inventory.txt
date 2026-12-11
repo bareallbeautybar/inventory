@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/11/2026, 12:45:49 PM
+Last Updated: 12/11/2026, 4:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -18,8 +18,8 @@ Barcode: US-GM-403R
 Size: 4 oz
 Price: 84
 Geneva Stock: 0
-Glen Ellyn Stock: 1
-Total Stock: 1
+Glen Ellyn Stock: 2
+Total Stock: 2
 
 ----------------------------------------
 
@@ -73,8 +73,8 @@ Barcode: 819069013292
 Size: 6 oz
 Price: 38
 Geneva Stock: 3
-Glen Ellyn Stock: 2
-Total Stock: 5
+Glen Ellyn Stock: 1
+Total Stock: 4
 
 ----------------------------------------
 
@@ -128,8 +128,8 @@ Barcode: 844206000361
 Size: 1.7 oz
 Price: 40
 Geneva Stock: 12
-Glen Ellyn Stock: 15
-Total Stock: 27
+Glen Ellyn Stock: 14
+Total Stock: 26
 
 ----------------------------------------
 
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 231
-Glen Ellyn Stock: 2
-Total Stock: 233
+Geneva Stock: 230
+Glen Ellyn Stock: 1
+Total Stock: 231
 
 ----------------------------------------
 
@@ -799,8 +799,8 @@ Barcode: 844206000521
 Size: 5 oz
 Price: 30
 Geneva Stock: 9
-Glen Ellyn Stock: 4
-Total Stock: 13
+Glen Ellyn Stock: 3
+Total Stock: 12
 
 ----------------------------------------
 
@@ -887,8 +887,8 @@ Barcode: GI126R
 Size: 1 oz
 Price: 12
 Geneva Stock: 0
-Glen Ellyn Stock: 2
-Total Stock: 2
+Glen Ellyn Stock: 0
+Total Stock: 0
 
 ----------------------------------------
 
@@ -1272,8 +1272,8 @@ Barcode: US-GM-125R
 Size: 2 oz
 Price: 94
 Geneva Stock: 5
-Glen Ellyn Stock: 5
-Total Stock: 10
+Glen Ellyn Stock: 4
+Total Stock: 9
 
 ----------------------------------------
 
@@ -1536,8 +1536,8 @@ Barcode: 819069013223
 Size: 2 oz
 Price: 52
 Geneva Stock: 0
-Glen Ellyn Stock: 2
-Total Stock: 2
+Glen Ellyn Stock: 0
+Total Stock: 0
 
 ----------------------------------------
 
@@ -1580,8 +1580,8 @@ Barcode: US-GM-002R
 Size: 4 oz
 Price: 50
 Geneva Stock: 5
-Glen Ellyn Stock: 4
-Total Stock: 9
+Glen Ellyn Stock: 3
+Total Stock: 8
 
 ----------------------------------------
 
