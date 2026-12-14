@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/14/2026, 12:45:49 PM
+Last Updated: 12/14/2026, 4:45:50 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -28,9 +28,9 @@ Brand: Glymed
 Barcode: US-GM-121R
 Size: 4 oz
 Price: 32
-Geneva Stock: 2
+Geneva Stock: 1
 Glen Ellyn Stock: 4
-Total Stock: 6
+Total Stock: 5
 
 ----------------------------------------
 
@@ -215,9 +215,9 @@ Brand: Berodin/Tuel
 Barcode: 844206002167
 Size: 0.5 oz
 Price: 20
-Geneva Stock: 7
+Geneva Stock: 19
 Glen Ellyn Stock: 2
-Total Stock: 9
+Total Stock: 21
 
 ----------------------------------------
 
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 230
+Geneva Stock: 229
 Glen Ellyn Stock: 1
-Total Stock: 231
+Total Stock: 230
 
 ----------------------------------------
 
@@ -611,9 +611,9 @@ Brand: Borboleta
 Barcode: 850013444090
 Size: 
 Price: 65
-Geneva Stock: -1
+Geneva Stock: -2
 Glen Ellyn Stock: 7
-Total Stock: 6
+Total Stock: 5
 
 ----------------------------------------
 
@@ -875,9 +875,9 @@ Brand: Glymed
 Barcode: US-GM-057R
 Size: 6.75 oz
 Price: 41
-Geneva Stock: 20
+Geneva Stock: 19
 Glen Ellyn Stock: 2
-Total Stock: 22
+Total Stock: 21
 
 ----------------------------------------
 
@@ -919,9 +919,9 @@ Brand: Skin For Life
 Barcode: 819069013261
 Size: 6 oz
 Price: 32
-Geneva Stock: 6
+Geneva Stock: 5
 Glen Ellyn Stock: 4
-Total Stock: 10
+Total Stock: 9
 
 ----------------------------------------
 
@@ -1337,9 +1337,9 @@ Brand: Skin For Life
 Barcode: 819069010093
 Size: 1.6 oz
 Price: 66
-Geneva Stock: 26
+Geneva Stock: 25
 Glen Ellyn Stock: 8
-Total Stock: 34
+Total Stock: 33
 
 ----------------------------------------
 
@@ -1722,9 +1722,9 @@ Brand: Skin For Life
 Barcode: 819069013148
 Size: 1 oz
 Price: 62
-Geneva Stock: 5
+Geneva Stock: 4
 Glen Ellyn Stock: 4
-Total Stock: 9
+Total Stock: 8
 
 ----------------------------------------
 
