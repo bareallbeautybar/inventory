@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/15/2026, 8:45:48 AM
+Last Updated: 12/15/2026, 12:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -1217,8 +1217,8 @@ Barcode: US-GM-031R
 Size: 1 oz
 Price: 74
 Geneva Stock: 6
-Glen Ellyn Stock: 1
-Total Stock: 7
+Glen Ellyn Stock: 4
+Total Stock: 10
 
 ----------------------------------------
 
@@ -1239,8 +1239,8 @@ Barcode: US-GM-058R
 Size: 1.69 oz
 Price: 88
 Geneva Stock: 16
-Glen Ellyn Stock: 5
-Total Stock: 21
+Glen Ellyn Stock: 6
+Total Stock: 22
 
 ----------------------------------------
 
@@ -1250,8 +1250,8 @@ Barcode: US-GM-029R
 Size: 1.6 oz
 Price: 66
 Geneva Stock: 6
-Glen Ellyn Stock: 0
-Total Stock: 6
+Glen Ellyn Stock: 3
+Total Stock: 9
 
 ----------------------------------------
 
@@ -1800,8 +1800,8 @@ Barcode: US-GM-089R
 Size: 2 oz
 Price: 57
 Geneva Stock: 1
-Glen Ellyn Stock: 0
-Total Stock: 1
+Glen Ellyn Stock: 1
+Total Stock: 2
 
 ----------------------------------------
 
@@ -1822,8 +1822,8 @@ Barcode: US-GM-28ER
 Size: 2 oz
 Price: 68
 Geneva Stock: 7
-Glen Ellyn Stock: 0
-Total Stock: 7
+Glen Ellyn Stock: 3
+Total Stock: 10
 
 ----------------------------------------
 
