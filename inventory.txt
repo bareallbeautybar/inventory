@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/22/2026, 12:45:48 PM
+Last Updated: 12/22/2026, 4:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -468,9 +468,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008687
 Size: 
 Price: 35
-Geneva Stock: 2
+Geneva Stock: 1
 Glen Ellyn Stock: 1
-Total Stock: 3
+Total Stock: 2
 
 ----------------------------------------
 
@@ -611,9 +611,9 @@ Brand: Borboleta
 Barcode: 850013444090
 Size: 
 Price: 65
-Geneva Stock: -4
+Geneva Stock: -5
 Glen Ellyn Stock: 7
-Total Stock: 3
+Total Stock: 2
 
 ----------------------------------------
 
@@ -1107,8 +1107,8 @@ Barcode: US-GM-035R
 Size: 0.5 oz
 Price: 16
 Geneva Stock: 2
-Glen Ellyn Stock: 6
-Total Stock: 8
+Glen Ellyn Stock: 5
+Total Stock: 7
 
 ----------------------------------------
 
@@ -1601,9 +1601,9 @@ Brand: Glymed
 Barcode: US-GM-404R
 Size: 1.69 oz
 Price: 90
-Geneva Stock: 4
+Geneva Stock: 3
 Glen Ellyn Stock: 4
-Total Stock: 8
+Total Stock: 7
 
 ----------------------------------------
 
