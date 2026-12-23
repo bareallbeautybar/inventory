@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/23/2026, 12:45:50 PM
+Last Updated: 12/23/2026, 4:45:47 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -149,9 +149,9 @@ Brand: Berodin/Tuel
 Barcode: 844206000170
 Size: 16 oz
 Price: 52
-Geneva Stock: 10
+Geneva Stock: 9
 Glen Ellyn Stock: 8
-Total Stock: 18
+Total Stock: 17
 
 ----------------------------------------
 
@@ -281,9 +281,9 @@ Brand: Hempz
 Barcode: 676280042711
 Size: 
 Price: 3.6
-Geneva Stock: 1
+Geneva Stock: 0
 Glen Ellyn Stock: 0
-Total Stock: 1
+Total Stock: 0
 
 ----------------------------------------
 
@@ -292,9 +292,9 @@ Brand: Hempz
 Barcode: 676280047143
 Size: 
 Price: 3.6
-Geneva Stock: 2
+Geneva Stock: 1
 Glen Ellyn Stock: 0
-Total Stock: 2
+Total Stock: 1
 
 ----------------------------------------
 
@@ -446,9 +446,9 @@ Brand: Rowe Casa Organics
 Barcode: 850040293531
 Size: 9 oz
 Price: 30
-Geneva Stock: 3
+Geneva Stock: 2
 Glen Ellyn Stock: 2
-Total Stock: 5
+Total Stock: 4
 
 ----------------------------------------
 
@@ -479,9 +479,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008038
 Size: 
 Price: 22.5
-Geneva Stock: 13
+Geneva Stock: 12
 Glen Ellyn Stock: 7
-Total Stock: 20
+Total Stock: 19
 
 ----------------------------------------
 
@@ -490,9 +490,9 @@ Brand: S. Jolie Spray Tan
 Barcode: 851397008052
 Size: 
 Price: 22.5
-Geneva Stock: 13
+Geneva Stock: 12
 Glen Ellyn Stock: 6
-Total Stock: 19
+Total Stock: 18
 
 ----------------------------------------
 
@@ -611,9 +611,9 @@ Brand: Borboleta
 Barcode: 850013444090
 Size: 
 Price: 65
-Geneva Stock: 12
-Glen Ellyn Stock: 7
-Total Stock: 19
+Geneva Stock: 11
+Glen Ellyn Stock: 13
+Total Stock: 24
 
 ----------------------------------------
 
@@ -666,9 +666,9 @@ Brand: BrowGal
 Barcode: 857374004079
 Size: 
 Price: 24
-Geneva Stock: 7
+Geneva Stock: 6
 Glen Ellyn Stock: 4
-Total Stock: 11
+Total Stock: 10
 
 ----------------------------------------
 
@@ -842,9 +842,9 @@ Brand: BiON
 Barcode: 658580349998
 Size: 4 oz
 Price: 34
-Geneva Stock: 3
+Geneva Stock: 2
 Glen Ellyn Stock: 1
-Total Stock: 4
+Total Stock: 3
 
 ----------------------------------------
 
@@ -1205,9 +1205,9 @@ Brand: Glymed
 Barcode: US-GM-41ER
 Size: 1 oz
 Price: 100
-Geneva Stock: 6
+Geneva Stock: 5
 Glen Ellyn Stock: 5
-Total Stock: 11
+Total Stock: 10
 
 ----------------------------------------
 
@@ -1260,9 +1260,9 @@ Brand: Glymed
 Barcode: US-GM-003R
 Size: 1.69 oz
 Price: 68
-Geneva Stock: 5
+Geneva Stock: 4
 Glen Ellyn Stock: 2
-Total Stock: 7
+Total Stock: 6
 
 ----------------------------------------
 
@@ -1326,9 +1326,9 @@ Brand: Skin For Life
 Barcode: 819069013186
 Size: 1.6 oz
 Price: 72
-Geneva Stock: 6
+Geneva Stock: 5
 Glen Ellyn Stock: 6
-Total Stock: 12
+Total Stock: 11
 
 ----------------------------------------
 
@@ -1810,9 +1810,9 @@ Brand: Glymed
 Barcode: US-GM-016R
 Size: 1.69 oz
 Price: 58
-Geneva Stock: 3
+Geneva Stock: 2
 Glen Ellyn Stock: 3
-Total Stock: 6
+Total Stock: 5
 
 ----------------------------------------
 
