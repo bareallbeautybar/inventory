@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/22/2026, 4:45:48 PM
+Last Updated: 12/22/2026, 8:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -545,9 +545,9 @@ Brand: Beautiful Brows & Lashes
 Barcode: 5060354224892
 Size: 
 Price: 32
-Geneva Stock: 224
+Geneva Stock: 222
 Glen Ellyn Stock: 0
-Total Stock: 224
+Total Stock: 222
 
 ----------------------------------------
 
@@ -611,9 +611,9 @@ Brand: Borboleta
 Barcode: 850013444090
 Size: 
 Price: 65
-Geneva Stock: -5
+Geneva Stock: 12
 Glen Ellyn Stock: 7
-Total Stock: 2
+Total Stock: 19
 
 ----------------------------------------
 
@@ -1040,9 +1040,9 @@ Brand: Berodin/Tuel
 Barcode: 844206000200
 Size: 0.5 oz
 Price: 60
-Geneva Stock: 3
+Geneva Stock: 4
 Glen Ellyn Stock: 2
-Total Stock: 5
+Total Stock: 6
 
 ----------------------------------------
 
@@ -1062,9 +1062,9 @@ Brand: Berodin/Tuel
 Barcode: 844206000330
 Size: 0.5 oz
 Price: 36
-Geneva Stock: 3
+Geneva Stock: 5
 Glen Ellyn Stock: 3
-Total Stock: 6
+Total Stock: 8
 
 ----------------------------------------
 
@@ -1106,9 +1106,9 @@ Brand: Glymed
 Barcode: US-GM-035R
 Size: 0.5 oz
 Price: 16
-Geneva Stock: 2
+Geneva Stock: 9
 Glen Ellyn Stock: 5
-Total Stock: 7
+Total Stock: 14
 
 ----------------------------------------
 
@@ -1172,9 +1172,9 @@ Brand: BiON
 Barcode: 837654648100
 Size: 1 oz
 Price: 25
-Geneva Stock: 3
+Geneva Stock: 4
 Glen Ellyn Stock: 3
-Total Stock: 6
+Total Stock: 7
 
 ----------------------------------------
 
