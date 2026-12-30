@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/30/2026, 8:45:48 AM
+Last Updated: 12/30/2026, 12:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -991,17 +991,6 @@ Total Stock: 1
 
 ----------------------------------------
 
-Product: EarthMama Bright Citrus Deodorant
-Brand: EarthMama
-Barcode: 857249001806
-Size: 2.65 oz
-Price: 5.8
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
 Product: EarthMama Ginger Fresh Deodorant
 Brand: EarthMama
 Barcode: 857249001813
@@ -1010,28 +999,6 @@ Price: 14.5
 Geneva Stock: 1
 Glen Ellyn Stock: 0
 Total Stock: 1
-
-----------------------------------------
-
-Product: Lady Face Mineral Sunscreen Stick-light/medium
-Brand: EarthMama
-Barcode: 859220010340
-Size: 0.74 oz
-Price: 16.48
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: Lady Face Mineral Sunscreen Stick-medium/dark
-Brand: EarthMama
-Barcode: 859220010777
-Size: 0.74 oz
-Price: 6.6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
 
 ----------------------------------------
 
@@ -1535,9 +1502,9 @@ Brand: Skin For Life
 Barcode: 819069013230
 Size: 2 oz
 Price: 52
-Geneva Stock: 6
+Geneva Stock: 4
 Glen Ellyn Stock: 3
-Total Stock: 9
+Total Stock: 7
 
 ----------------------------------------
 
@@ -1846,204 +1813,6 @@ Price: 33
 Geneva Stock: 2
 Glen Ellyn Stock: 2
 Total Stock: 4
-
-----------------------------------------
-
-Product: 10ml Antibac Essentials
-Brand: Skin For Life
-Barcode: 2766be65-6097-4150-b868-5be385b57591
-Size: 
-Price: 10
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Gentle Gel Cleanser Travel
-Brand: Skin For Life
-Barcode: 73e44e9e-3972-43a9-874a-8bb7f562a3a0
-Size: 
-Price: 6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Gentle Milk Cleanser Travel
-Brand: Skin For Life
-Barcode: 8d493c70-0cee-4b8c-a196-c0a10e588c9b
-Size: 
-Price: 6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Instant Soothing Toner
-Brand: Skin For Life
-Barcode: 1dee4863-9414-40f5-8fab-1fc7e813e541
-Size: 
-Price: 6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Moisture Complex
-Brand: Skin For Life
-Barcode: dbffe001-88bd-461c-a1e4-cfecd3f2bc2c
-Size: 
-Price: 12
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml papaya enzyme
-Brand: Skin For Life
-Barcode: custom-125
-Size: 
-Price: 8
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Renewal Serum
-Brand: Skin For Life
-Barcode: 787b915a-0d98-4b62-adb4-5fdc4c6d6454
-Size: 
-Price: 16
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml revitalizing mint mask
-Brand: Skin For Life
-Barcode: custom-124
-Size: 
-Price: 10
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Salicylic Gel Cleanser Travel
-Brand: Skin For Life
-Barcode: 38746e63-3132-4fe6-9658-42a0397349bf
-Size: 
-Price: 6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Salicylic Toner
-Brand: Skin For Life
-Barcode: ac9c8ed4-d070-473c-b2cd-dd90f09bd4e5
-Size: 
-Price: 6
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml skin scrub
-Brand: Skin For Life
-Barcode: custom-123
-Size: 
-Price: 8
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Sol Defense Medium
-Brand: Skin For Life
-Barcode: 54ef22ea-367c-4788-a2d8-e07327fa82c6
-Size: 
-Price: 8
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Sol Defense Natural
-Brand: Skin For Life
-Barcode: f0453fb7-623b-4eed-9e56-7e4d07a9923f
-Size: 
-Price: 8
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Ultra Performing Complex
-Brand: Skin For Life
-Barcode: 1b182b84-8c20-459e-b072-47f4f424c03f
-Size: 
-Price: 14
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Vita A Lift
-Brand: Skin For Life
-Barcode: e363e311-f353-4cb7-824e-7e7f6ab117fd
-Size: 
-Price: 24
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Vita A+C
-Brand: Skin For Life
-Barcode: dbc4167e-40a7-4135-9d7d-83cbf8afd62f
-Size: 
-Price: 22
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Vita C Peptide Serum
-Brand: Skin For Life
-Barcode: a3585818-f7ac-41ea-b4be-0377d7b277bc
-Size: 
-Price: 20
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
-
-----------------------------------------
-
-Product: 10ml Vital Recovery Concentrate
-Brand: Skin For Life
-Barcode: a0d5b8b2-a2e3-4f69-ba44-ac8ce556b725
-Size: 
-Price: 13
-Geneva Stock: 0
-Glen Ellyn Stock: 0
-Total Stock: 0
 
 ----------------------------------------
 
