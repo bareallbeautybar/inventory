@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/29/2026, 4:45:48 PM
+Last Updated: 12/29/2026, 8:45:49 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -1112,6 +1112,17 @@ Total Stock: 14
 
 ----------------------------------------
 
+Product: Lip Enhancer with Warming Actives | Glymed+
+Brand: Glymed
+Barcode: US-GM-82ER
+Size: 10 ml
+Price: 40
+Geneva Stock: 0
+Glen Ellyn Stock: 0
+Total Stock: 0
+
+----------------------------------------
+
 Product: Age Defying Eye Cream | Rowe Casa Organics
 Brand: Rowe Casa Organics
 Barcode: 810167450613
@@ -1193,10 +1204,10 @@ Product: Age Delay Cream | Glymed+
 Brand: Glymed
 Barcode: US-GM-38ER
 Size: 1.69 oz
-Price: 155
-Geneva Stock: 0
+Price: 96
+Geneva Stock: 5
 Glen Ellyn Stock: 2
-Total Stock: 2
+Total Stock: 7
 
 ----------------------------------------
 
