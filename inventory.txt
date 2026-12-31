@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 12/30/2026, 4:45:51 PM
+Last Updated: 12/30/2026, 8:45:48 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -1073,9 +1073,9 @@ Brand: Glymed
 Barcode: US-GM-035R
 Size: 0.5 oz
 Price: 16
-Geneva Stock: 9
+Geneva Stock: 8
 Glen Ellyn Stock: 5
-Total Stock: 14
+Total Stock: 13
 
 ----------------------------------------
 
