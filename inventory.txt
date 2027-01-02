@@ -1,5 +1,5 @@
 BARE ALL BEAUTY BAR INVENTORY
-Last Updated: 1/2/2027, 8:45:47 AM
+Last Updated: 1/2/2027, 12:46:45 PM
 
 Product: mini highlighter (cherub)
 Brand: BrowGal
@@ -172,8 +172,8 @@ Barcode: 844206001290
 Size: 1 oz
 Price: 66
 Geneva Stock: 3
-Glen Ellyn Stock: 2
-Total Stock: 5
+Glen Ellyn Stock: 1
+Total Stock: 4
 
 ----------------------------------------
 
@@ -700,8 +700,8 @@ Barcode: 857374004109
 Size: 
 Price: 24
 Geneva Stock: 23
-Glen Ellyn Stock: 5
-Total Stock: 28
+Glen Ellyn Stock: 4
+Total Stock: 27
 
 ----------------------------------------
 
@@ -1810,9 +1810,9 @@ Brand: Rowe Casa Organics
 Barcode: 810167450989
 Size: 2 oz
 Price: 33
-Geneva Stock: 2
+Geneva Stock: 0
 Glen Ellyn Stock: 2
-Total Stock: 4
+Total Stock: 2
 
 ----------------------------------------
 
